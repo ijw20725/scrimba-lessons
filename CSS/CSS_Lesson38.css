@@ -1,17 +1,11 @@
-.styling {
-
-	display: block;
-	margin: 0px auto;
+body {
 	text-align: center;
-	font-family: "Happy Monkey", system-ui;
-  	font-weight: 400;
-  	font-style: normal;
-
+	font-family: "Happy Monkey", cursive;
 }
 
 #style {
 	
 	width: 150px;
-	border-radius: 100px;	
+	border-radius: 50%;	
 	
 }

@@ -1,0 +1,14 @@
+body {
+	text-align: center;
+	font-family: "Happy Monkey", cursive;
+	background:#800020;
+	color: #ffffff;
+
+}
+
+#style {
+	
+	width: 150px;
+	border-radius: 100px;	
+	border: 6px solid #B5651D;
+}
